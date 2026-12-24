@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="1500" viewBox="0 0 1420 1500">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="710.0" y="52" font-family="DejaVu Sans" font-size="26" fill="#1F1F1F" text-anchor="middle" font-weight="bold">Agentic NEISS Disposition Predictor: Information Flow</text>
+<text x="710.0" y="82" font-family="DejaVu Sans" font-size="15" fill="#555" text-anchor="middle" font-weight="normal">LLM agents handle language and judgment; ML models handle prediction; humans handle risk</text>
+<rect x="430.0" y="115" width="440" height="75" rx="12" fill="#E6F1FB" stroke="#185FA5" stroke-width="2.5"/>
+<text x="650.0" y="149.0" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#0C3B6B" text-anchor="middle">NEISS Narrative (only input)</text>
+<text x="650.0" y="170.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#0C3B6B" text-anchor="middle">outcome words masked before use</text>
+<rect x="920" y="115" width="300" height="75" rx="12" fill="#E6F1FB" stroke="#185FA5" stroke-width="2.5"/>
+<text x="1070.0" y="149.0" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#0C3B6B" text-anchor="middle">True NEISS Columns</text>
+<text x="1070.0" y="170.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#0C3B6B" text-anchor="middle">training labels + cross-check only</text>
+<rect x="430.0" y="240" width="440" height="95" rx="12" fill="#EEEDFE" stroke="#534AB7" stroke-width="2.5"/>
+<text x="650.0" y="274.0" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#2E2878" text-anchor="middle">Extractor Agent (LLM)</text>
+<text x="650.0" y="295.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#2E2878" text-anchor="middle">3B open model, zero-shot (fine-tuning next)</text>
+<text x="650.0" y="315.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#2E2878" text-anchor="middle">Narrative to the 14 NEISS fields (JSON)</text>
+<path d="M 650 190 L 650 236" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="430.0" y="400" width="440" height="90" rx="12" fill="#EEEDFE" stroke="#534AB7" stroke-width="2.5"/>
+<text x="650.0" y="441.5" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#2E2878" text-anchor="middle">Validator Agent (rules + LLM)</text>
+<text x="650.0" y="463.0" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#2E2878" text-anchor="middle">Valid codes, consistency, product lookup</text>
+<path d="M 650 335 L 650 396" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="662" y="362" font-family="DejaVu Sans" font-size="13" fill="#444" text-anchor="start" font-weight="normal">extracted features</text>
+<rect x="920" y="405" width="300" height="80" rx="12" fill="#E6F1FB" stroke="#185FA5" stroke-width="2.5"/>
+<text x="1070.0" y="441.5" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#0C3B6B" text-anchor="middle">NEISS Coding Manual</text>
+<text x="1070.0" y="463.0" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#0C3B6B" text-anchor="middle">product list, searched via RAG</text>
+<path d="M 920 445 L 874 445" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<path d="M 1070 190 L 1070 380 L 820 380 L 820 396" fill="none" stroke="#444" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#ah)"/>
+<text x="1080" y="290" font-family="DejaVu Sans" font-size="13" fill="#185FA5" text-anchor="start" font-weight="normal">eval only</text>
+<path d="M 430.0 460 L 370 460 L 370 288 L 426.0 288" fill="none" stroke="#534AB7" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#ah)"/>
+<rect x="140" y="345" width="210" height="60" rx="12" fill="#EEEDFE" stroke="#534AB7" stroke-width="2.5"/>
+<text x="245.0" y="371.5" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#2E2878" text-anchor="middle">Fails check?</text>
+<text x="245.0" y="393.0" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#2E2878" text-anchor="middle">retry with the reason</text>
+<rect x="430.0" y="555" width="440" height="75" rx="12" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="2.5"/>
+<text x="650.0" y="589.0" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#333230" text-anchor="middle">Router (Python)</text>
+<text x="650.0" y="610.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#333230" text-anchor="middle">Sends each feature to its specialist</text>
+<path d="M 650 490 L 650 551" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="662" y="528" font-family="DejaVu Sans" font-size="13" fill="#444" text-anchor="start" font-weight="normal">validated features</text>
+<path d="M 1220 152 L 1270 152 L 1270 592 L 874 592" fill="none" stroke="#444" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#ah)"/>
+<text x="1282" y="380" font-family="DejaVu Sans" font-size="13" fill="#185FA5" text-anchor="start" font-weight="normal">training only</text>
+<rect x="107.0" y="700" width="258" height="95" rx="12" fill="#E1F5EE" stroke="#0F6E56" stroke-width="2.5"/>
+<text x="236.0" y="734.0" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#084536" text-anchor="middle">Injury Specialist</text>
+<text x="236.0" y="755.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#084536" text-anchor="middle">HistGradientBoosting</text>
+<text x="236.0" y="775.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#084536" text-anchor="middle">body part, diagnosis</text>
+<path d="M 650 630 L 650 660 L 236.0 660 L 236.0 696" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="383.0" y="700" width="258" height="95" rx="12" fill="#E1F5EE" stroke="#0F6E56" stroke-width="2.5"/>
+<text x="512.0" y="734.0" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#084536" text-anchor="middle">Patient Specialist</text>
+<text x="512.0" y="755.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#084536" text-anchor="middle">HistGradientBoosting</text>
+<text x="512.0" y="775.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#084536" text-anchor="middle">age, sex, hispanic</text>
+<path d="M 650 630 L 650 660 L 512.0 660 L 512.0 696" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="659.0" y="700" width="258" height="95" rx="12" fill="#E1F5EE" stroke="#0F6E56" stroke-width="2.5"/>
+<text x="788.0" y="734.0" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#084536" text-anchor="middle">Mechanism Specialist</text>
+<text x="788.0" y="755.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#084536" text-anchor="middle">HistGradientBoosting</text>
+<text x="788.0" y="775.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#084536" text-anchor="middle">product group, location, fire</text>
+<path d="M 650 630 L 650 660 L 788.0 660 L 788.0 696" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="935.0" y="700" width="258" height="95" rx="12" fill="#E1F5EE" stroke="#0F6E56" stroke-width="2.5"/>
+<text x="1064.0" y="734.0" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#084536" text-anchor="middle">Behavior Specialist</text>
+<text x="1064.0" y="755.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#084536" text-anchor="middle">HistGradientBoosting</text>
+<text x="1064.0" y="775.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#084536" text-anchor="middle">alcohol, drug</text>
+<path d="M 650 630 L 650 660 L 1064.0 660 L 1064.0 696" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="430.0" y="875" width="440" height="80" rx="12" fill="#E1F5EE" stroke="#0F6E56" stroke-width="2.5"/>
+<text x="650.0" y="911.5" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#084536" text-anchor="middle">Meta-Learner</text>
+<text x="650.0" y="933.0" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#084536" text-anchor="middle">Multinomial Logistic Regression, 5 classes</text>
+<path d="M 236.0 795 L 236.0 835 L 650 835 L 650 871" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<path d="M 512.0 795 L 512.0 835 L 650 835 L 650 871" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<path d="M 788.0 795 L 788.0 835 L 650 835 L 650 871" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<path d="M 1064.0 795 L 1064.0 835 L 650 835 L 650 871" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="662" y="860" font-family="DejaVu Sans" font-size="13" fill="#444" text-anchor="start" font-weight="normal">4 x 5 calibrated probabilities</text>
+<rect x="430.0" y="1015" width="440" height="75" rx="12" fill="#FBEAF0" stroke="#993556" stroke-width="2.5"/>
+<text x="650.0" y="1049.0" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#5E1F34" text-anchor="middle">SHAP Explanations (XAI)</text>
+<text x="650.0" y="1070.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#5E1F34" text-anchor="middle">Why each specialist and the meta-learner decided</text>
+<path d="M 650 955 L 650 1011" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="430.0" y="1150" width="440" height="95" rx="12" fill="#EEEDFE" stroke="#534AB7" stroke-width="2.5"/>
+<text x="650.0" y="1184.0" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#2E2878" text-anchor="middle">Explainer Agent (LLM)</text>
+<text x="650.0" y="1205.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#2E2878" text-anchor="middle">SHAP + probabilities to a plain-English note</text>
+<text x="650.0" y="1225.5" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#2E2878" text-anchor="middle">uses only the numbers it is given</text>
+<path d="M 650 1090 L 650 1146" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<polygon points="650,1278 840,1340 650,1402 460,1340" fill="#FAEEDA" stroke="#BA7517" stroke-width="2.5"/>
+<text x="650" y="1336" font-family="DejaVu Sans" font-size="16" fill="#6B4208" text-anchor="middle" font-weight="bold">Human-in-the-loop Gate</text>
+<text x="650" y="1358" font-family="DejaVu Sans" font-size="13" fill="#6B4208" text-anchor="middle" font-weight="normal">Confident and low-risk?</text>
+<path d="M 650 1245 L 650 1274" fill="none" stroke="#444" stroke-width="2.2" marker-end="url(#ah)"/>
+<rect x="90" y="1300" width="300" height="80" rx="12" fill="#FAEEDA" stroke="#BA7517" stroke-width="2.5"/>
+<text x="240.0" y="1336.5" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#6B4208" text-anchor="middle">Auto report</text>
+<text x="240.0" y="1358.0" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#6B4208" text-anchor="middle">sent to clinician dashboard</text>
+<rect x="910" y="1292" width="340" height="96" rx="12" fill="#FAEEDA" stroke="#BA7517" stroke-width="2.5"/>
+<text x="1080.0" y="1326.5" font-family="DejaVu Sans" font-size="19" font-weight="bold" fill="#6B4208" text-anchor="middle">Doctor reviews the case</text>
+<text x="1080.0" y="1348.0" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#6B4208" text-anchor="middle">low confidence, failed validation,</text>
+<text x="1080.0" y="1368.0" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#6B4208" text-anchor="middle">or fatality / transfer predicted</text>
+<path d="M 460 1340 L 394 1340" fill="none" stroke="#0F6E56" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="427.0" y="1328" font-family="DejaVu Sans" font-size="15" fill="#0F6E56" text-anchor="middle" font-weight="bold">Yes</text>
+<path d="M 840 1340 L 906 1340" fill="none" stroke="#993556" stroke-width="2.2" marker-end="url(#ah)"/>
+<text x="873.0" y="1328" font-family="DejaVu Sans" font-size="15" fill="#993556" text-anchor="middle" font-weight="bold">No</text>
+<rect x="30" y="240" width="60" height="1005" rx="10" fill="#F7F7F5" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="60" y="742" font-family="DejaVu Sans" font-size="16" fill="#444" text-anchor="middle" transform="rotate(-90 60 742)">Observability: every agent step logged (LangSmith)</text>
+<rect x="150" y="1435" width="24" height="24" rx="5" fill="#E6F1FB" stroke="#185FA5" stroke-width="2"/>
+<text x="182" y="1453" font-family="DejaVu Sans" font-size="14" fill="#333" text-anchor="start" font-weight="normal">Data / knowledge</text>
+<rect x="344.9375" y="1435" width="24" height="24" rx="5" fill="#EEEDFE" stroke="#534AB7" stroke-width="2"/>
+<text x="376.9375" y="1453" font-family="DejaVu Sans" font-size="14" fill="#333" text-anchor="start" font-weight="normal">LLM agent</text>
+<rect x="489.5" y="1435" width="24" height="24" rx="5" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="2"/>
+<text x="521.5" y="1453" font-family="DejaVu Sans" font-size="14" fill="#333" text-anchor="start" font-weight="normal">Python code</text>
+<rect x="648.234375" y="1435" width="24" height="24" rx="5" fill="#E1F5EE" stroke="#0F6E56" stroke-width="2"/>
+<text x="680.234375" y="1453" font-family="DejaVu Sans" font-size="14" fill="#333" text-anchor="start" font-weight="normal">ML model</text>
+<rect x="788.15625" y="1435" width="24" height="24" rx="5" fill="#FBEAF0" stroke="#993556" stroke-width="2"/>
+<text x="820.15625" y="1453" font-family="DejaVu Sans" font-size="14" fill="#333" text-anchor="start" font-weight="normal">Explainability</text>
+<rect x="954.3125" y="1435" width="24" height="24" rx="5" fill="#FAEEDA" stroke="#BA7517" stroke-width="2"/>
+<text x="986.3125" y="1453" font-family="DejaVu Sans" font-size="14" fill="#333" text-anchor="start" font-weight="normal">Human safety</text>
+</svg>

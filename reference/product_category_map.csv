@@ -1,0 +1,761 @@
+code,title,category,category_code
+0,(not in 2019 manual),None / Not Applicable,0
+106,Electric clothes dryers without washers,General Household Appliances,1
+107,Gas clothes dryers without washers,General Household Appliances,1
+110,Electric heating pads,General Household Appliances,1
+112,Sewing machines or accessories,General Household Appliances,1
+113,Floor buffers or waxers,General Household Appliances,1
+114,Rug shampooers,General Household Appliances,1
+115,Vacuum cleaners,General Household Appliances,1
+116,Electric brooms,General Household Appliances,1
+118,Gas water heaters,General Household Appliances,1
+125,Water softeners or conditioners (appliances),General Household Appliances,1
+127,"Clothes dryers, not specified",General Household Appliances,1
+131,"Propane, LP or butane gas tanks or fittings",General Household Appliances,1
+132,Electric blankets or sheets,General Household Appliances,1
+134,"Water heaters, not specified",General Household Appliances,1
+136,Drinking fountains,Home Furnishings & Fixtures,4
+137,Automatic doors or door openers (excluding garage doors),General Household Appliances,1
+138,Automatic garage doors or door openers,General Household Appliances,1
+140,"Washing machines, other or not specified",General Household Appliances,1
+212,Electric corn poppers,Kitchen / Housewares,2
+214,Dishwashers,Kitchen / Housewares,2
+215,Electric blenders,Kitchen / Housewares,2
+216,"Electric counter-top ovens, broilers or toaster ovens",Kitchen / Housewares,2
+217,Electric coffee makers or teapots,Kitchen / Housewares,2
+218,Electric or battery-powered knives,Kitchen / Housewares,2
+219,Electric deep fryers,Kitchen / Housewares,2
+221,Food warmers,Kitchen / Housewares,2
+222,Electric frying pans and skillets,Kitchen / Housewares,2
+223,Electric griddles,Kitchen / Housewares,2
+224,Hot plates,Kitchen / Housewares,2
+227,Ice makers (separate from refrigerators),Kitchen / Housewares,2
+231,Electric mixers,Kitchen / Housewares,2
+234,Toasters (excluding toaster ovens),Kitchen / Housewares,2
+235,Electric waffle irons,Kitchen / Housewares,2
+236,Faucet water heaters,Home Furnishings & Fixtures,4
+237,Garbage disposers,Kitchen / Housewares,2
+240,Electric knife sharpeners,Kitchen / Housewares,2
+241,Rotisseries,Kitchen / Housewares,2
+252,Trash compactors,Kitchen / Housewares,2
+255,Clothes steamers,Kitchen / Housewares,2
+263,Freezers (separate from refrigerators),Kitchen / Housewares,2
+264,Microwave ovens,Kitchen / Housewares,2
+268,Slow cookers,Kitchen / Housewares,2
+269,Electric kettles or hot pots,Kitchen / Housewares,2
+271,Juicers,Kitchen / Housewares,2
+274,Ice cream makers,Kitchen / Housewares,2
+275,Food processors,Kitchen / Housewares,2
+276,Refrigerators,Kitchen / Housewares,2
+277,Clothing irons,Personal Use Items,7
+278,Electric ranges or ovens (excl. counter-top ovens),Kitchen / Housewares,2
+279,Gas ranges or ovens,Kitchen / Housewares,2
+280,Other ranges or ovens,Kitchen / Housewares,2
+281,"Ranges or ovens, not specified",Kitchen / Housewares,2
+304,Humidifiers,"Heating, Cooling, Ventilation",3
+305,Vaporizers,"Heating, Cooling, Ventilation",3
+306,Dehumidifiers,"Heating, Cooling, Ventilation",3
+307,Air purifiers,"Heating, Cooling, Ventilation",3
+308,Boilers,"Heating, Cooling, Ventilation",3
+310,Gas furnaces (excluding floor furnaces),"Heating, Cooling, Ventilation",3
+311,Oil furnaces (excluding floor furnaces),"Heating, Cooling, Ventilation",3
+312,Electric baseboard heaters,"Heating, Cooling, Ventilation",3
+316,"Wood burning fireplaces, factory built","Heating, Cooling, Ventilation",3
+322,"Furnaces, other or not specified","Heating, Cooling, Ventilation",3
+334,"Gas-burning fireplaces, factory built","Heating, Cooling, Ventilation",3
+336,Built-in fireplaces,"Heating, Cooling, Ventilation",3
+340,Thermostats (for heating or cooling systems),"Heating, Cooling, Ventilation",3
+342,"Fireplaces, not specified","Heating, Cooling, Ventilation",3
+346,"Electric fireplaces, factory built","Heating, Cooling, Ventilation",3
+348,Portable electric heaters,"Heating, Cooling, Ventilation",3
+365,Heat pumps,"Heating, Cooling, Ventilation",3
+367,Coal or wood-burning stoves,"Heating, Cooling, Ventilation",3
+371,Ductwork for heating or cooling systems (excluding flues),"Heating, Cooling, Ventilation",3
+372,"Brick, stone or masonry chimneys","Heating, Cooling, Ventilation",3
+373,"Metal chimneys, stovepipes or flues","Heating, Cooling, Ventilation",3
+374,Pipes (excluding smoking pipes),"Heating, Cooling, Ventilation",3
+378,"Chimneys, not specified","Heating, Cooling, Ventilation",3
+379,Radiators (excluding vehicle radiators),"Heating, Cooling, Ventilation",3
+380,Fans,"Heating, Cooling, Ventilation",3
+381,Air conditioners,"Heating, Cooling, Ventilation",3
+388,"Electric heaters, not elsewhere classified","Heating, Cooling, Ventilation",3
+390,"Heat tapes, electric","Heating, Cooling, Ventilation",3
+391,Portable gas or LP heaters,"Heating, Cooling, Ventilation",3
+392,"Gas or LP heaters, other or not specified","Heating, Cooling, Ventilation",3
+393,"Heaters or heating systems, other or not specified","Heating, Cooling, Ventilation",3
+394,Outdoor patio heaters or firepits (manufactured),"Heating, Cooling, Ventilation",3
+399,Kerosene or oil heaters,"Heating, Cooling, Ventilation",3
+401,Nonelectric can openers,General Household Appliances,1
+405,Unpowered coffee makers or teapots,General Household Appliances,1
+408,Ironing boards or covers,General Household Appliances,1
+412,Pressure cookers or canners,General Household Appliances,1
+413,"Waste containers, trash baskets or refuse bins",General Household Appliances,1
+416,Corkscrews,General Household Appliances,1
+417,Flatware (excluding knives),General Household Appliances,1
+419,"Tie racks, belt racks or other clothes hangers",General Household Appliances,1
+420,Manual scissors,General Household Appliances,1
+421,Nonelectric knife sharpeners,General Household Appliances,1
+422,Bottle openers,General Household Appliances,1
+427,Ice picks,General Household Appliances,1
+428,"Kitchen gadgets, not elsewhere classified",General Household Appliances,1
+429,Food skewers,General Household Appliances,1
+431,Toothpicks or hor d'oeuvres picks,General Household Appliances,1
+432,Trays (excluding food warmers),General Household Appliances,1
+434,Doorstops,General Household Appliances,1
+435,"Kitchen mixing bowls, canisters or similar containers (excluding plastic products)",General Household Appliances,1
+436,"Potholders, oven mitts or hot pads",General Household Appliances,1
+438,Laundry baskets,General Household Appliances,1
+443,Drinking straws,General Household Appliances,1
+444,"Knife sharpeners, not specified",General Household Appliances,1
+450,"Scissors, not specified",General Household Appliances,1
+452,"Coffee makers or teapots, not specified",General Household Appliances,1
+453,"Can openers, not specified",General Household Appliances,1
+460,Metal cookware (nonelectric; excluding pressure cookers and canners),General Household Appliances,1
+461,Nonmetal cookware (nonelectric),General Household Appliances,1
+462,Chafing dishes or fondue pots,General Household Appliances,1
+463,"Candles, candlesticks and other candle holders",General Household Appliances,1
+464,"Knives, not elsewhere classified",General Household Appliances,1
+465,Other cookware,General Household Appliances,1
+466,"Cookware, not specified",General Household Appliances,1
+469,Slicers and choppers,General Household Appliances,1
+471,Food grinders,General Household Appliances,1
+474,"Tableware and accessories (excluding drinking glasses, cups, and mugs)",General Household Appliances,1
+477,Thermometers (excluding medical thermometers),General Household Appliances,1
+478,"Drinking glasses, cups, and mugs",General Household Appliances,1
+480,Manual cleaning equipment (excluding buckets or pails),General Household Appliances,1
+481,Bread making machines,General Household Appliances,1
+482,"Appliances, other or not specified",General Household Appliances,1
+519,Television tables or stands,Personal Use Items,7
+529,"Telescopes, binoculars, microscopes or magnifying glasses",Personal Use Items,7
+530,Phonograph records,Personal Use Items,7
+531,Recording tapes,Personal Use Items,7
+536,Photographic equipment (excluding chemicals and projectors),Personal Use Items,7
+545,Amateur two-way radios,Personal Use Items,7
+546,Stereo or hi-fi components or accessories (excluding self-contained units),Personal Use Items,7
+547,"Sound recording, reproducing or receiving equipment, not specified",Personal Use Items,7
+549,Projectors,Personal Use Items,7
+550,Telephones or telephone accessories,Personal Use Items,7
+552,"Antennas, not specified",Personal Use Items,7
+555,Radios (self-contained units; excluding two-way radios),Personal Use Items,7
+557,Computers (equipment and electronic games),Personal Use Items,7
+559,"Radios, not specified",Personal Use Items,7
+561,Outdoor antennas (separate),Personal Use Items,7
+562,Laser pointers,Personal Use Items,7
+565,"Musical instruments, electric or battery operated",Personal Use Items,7
+566,"Musical instruments, not electric or not battery operated or not specified",Personal Use Items,7
+567,Coaxial Cable,Personal Use Items,7
+569,Art and ceramic supplies or equipment (excl. paintbrushes),Personal Use Items,7
+571,Business and office machines,Personal Use Items,7
+572,Televisions,Personal Use Items,7
+573,"Other sound recording, reproducing or receiving equipment",Personal Use Items,7
+574,"Remote control, universal or not stated (excl. remote controls for toys)",Toys & Children's Products,12
+575,Compact disks (CDs) and DVDs,Personal Use Items,7
+576,Video players and recorders (excl. cameras),Personal Use Items,7
+604,"Desks, dressers, chests, bureaus, or buffets",Home Furnishings & Fixtures,4
+606,Generators or power plants,Home Furnishings & Fixtures,4
+609,Glass bathtub or shower enclosures,Home Furnishings & Fixtures,4
+610,Nonglass bathtub or shower enclosures,Home Furnishings & Fixtures,4
+611,"Bathtubs or showers (including fixtures or accessories; excluding enclosures, faucets, spigots and towel racks)",Home Furnishings & Fixtures,4
+612,"Runners, throw rugs or doormats (excluding bathtub mats)",Home Furnishings & Fixtures,4
+613,"Room-sized, wall-to-wall or outdoor carpeting (excluding runners)",Home Furnishings & Fixtures,4
+617,"Draperies, curtains or shower curtains (fabric or plastic)",Home Furnishings & Fixtures,4
+618,Stepladders (excluding step stools),Home Furnishings & Fixtures,4
+620,Step stools,Home Furnishings & Fixtures,4
+623,Butane or LP gas meters,Home Furnishings & Fixtures,4
+627,Light bulbs (excluding Christmas tree light bulbs),Home Furnishings & Fixtures,4
+628,"Electric chandeliers, hanging lamps or other attached light fixtures",Home Furnishings & Fixtures,4
+638,"Window shades, venetian blinds or indoor shutters",Home Furnishings & Fixtures,4
+639,Flashlights or battery-powered lanterns,Home Furnishings & Fixtures,4
+648,Sinks (excluding faucets),Home Furnishings & Fixtures,4
+649,Toilets,Home Furnishings & Fixtures,4
+651,Table linens,Home Furnishings & Fixtures,4
+652,"Pictures, picture frames or wall decorations",Home Furnishings & Fixtures,4
+653,Artificial flowers or plants,Home Furnishings & Fixtures,4
+654,"Knickknacks, statues, vases or urns",Home Furnishings & Fixtures,4
+657,Towel racks or bars,Home Furnishings & Fixtures,4
+661,Bunk beds,Home Furnishings & Fixtures,4
+662,Waterbeds or water pillows,Home Furnishings & Fixtures,4
+663,Fireplace equipment,Home Furnishings & Fixtures,4
+666,Towels or cloths,Home Furnishings & Fixtures,4
+667,"Bedspreads, throws or comforters",Home Furnishings & Fixtures,4
+669,Clothespins,Home Furnishings & Fixtures,4
+670,"Chair, recliner",Home Furnishings & Fixtures,4
+671,"Chair, rocking",Home Furnishings & Fixtures,4
+672,Laundry hampers,Home Furnishings & Fixtures,4
+676,"Rugs or carpets, not specified",Home Furnishings & Fixtures,4
+679,"Sofas, couches, davenports, divans or studio couches",Home Furnishings & Fixtures,4
+680,"Convertible beds, hideaway beds or sofa beds",Home Furnishings & Fixtures,4
+685,Extension cords,Home Furnishings & Fixtures,4
+687,Benches (excluding work benches),Home Furnishings & Fixtures,4
+689,"Blankets, not specified",Home Furnishings & Fixtures,4
+692,Magazine racks or book ends,Home Furnishings & Fixtures,4
+693,Footlockers,Home Furnishings & Fixtures,4
+698,Hot tubs or home spas,Home Furnishings & Fixtures,4
+699,Faucets or spigots,Home Furnishings & Fixtures,4
+701,Fire extinguishers,Home Maintenance / Cleaning Products,6
+702,Fire or smoke alarms,Home Maintenance / Cleaning Products,6
+704,Burglar alarms,Home Maintenance / Cleaning Products,6
+706,"Lightning rods or arresters, antenna discharge units or other grounding devices",Home Maintenance / Cleaning Products,6
+707,"Padlocks, chain locks or other locks",Home Maintenance / Cleaning Products,6
+709,Safes,Home Maintenance / Cleaning Products,6
+711,Fire escape devices (excluding ladders),Home Maintenance / Cleaning Products,6
+712,Carbon monoxide detectors,Home Maintenance / Cleaning Products,6
+713,Fire sprinklers,Home Maintenance / Cleaning Products,6
+714,(not in 2019 manual),Home Maintenance / Cleaning Products,6
+803,Power sanders,Home Workshop / Power Tools,9
+804,Power routers,Home Workshop / Power Tools,9
+805,Power lathes,Home Workshop / Power Tools,9
+807,Power jointers,Home Workshop / Power Tools,9
+809,Other portable or stationary power tools,Home Workshop / Power Tools,9
+814,"Hoists, lifts, jacks or jack stands",Home Workshop / Power Tools,9
+819,Electric motors (separate),Home Workshop / Power Tools,9
+820,Internal combustion engines (nonvehicular),Home Workshop / Power Tools,9
+821,Automotive tools or accessories,Home Workshop / Power Tools,9
+823,Air compressors (separate),Home Workshop / Power Tools,9
+827,Hammers,Home Workshop / Power Tools,9
+828,Screwdrivers,Home Workshop / Power Tools,9
+829,Manual drills,Home Workshop / Power Tools,9
+830,Hand saws,Home Workshop / Power Tools,9
+832,Portable circular power saws,Home Workshop / Power Tools,9
+833,Workshop compounds or chemicals,Home Workshop / Power Tools,9
+834,Heavy-duty workshop staplers,Home Workshop / Power Tools,9
+835,Toolboxes or tool kits (excluding tools),Home Workshop / Power Tools,9
+836,Knives with replaceable blades,Home Workshop / Power Tools,9
+837,"Wire, not specified",Home Workshop / Power Tools,9
+841,Bench or table saws,Home Workshop / Power Tools,9
+842,Band saws,Home Workshop / Power Tools,9
+843,Radial arm saws,Home Workshop / Power Tools,9
+845,"Saws, not specified",Home Workshop / Power Tools,9
+847,"Drills, not specified",Home Workshop / Power Tools,9
+852,Rope or string (excluding mountain climbing or jump ropes and kite strings),Home Workshop / Power Tools,9
+854,Workshop furnishings,Home Workshop / Power Tools,9
+855,Portable power drills and accessories,Home Workshop / Power Tools,9
+856,Stationary power drills and accessories,Home Workshop / Power Tools,9
+857,"Pliers, wire cutters or wrenches",Home Workshop / Power Tools,9
+859,"Soldering equipment, not specified",Home Workshop / Power Tools,9
+862,Manual filing or sanding tools,Home Workshop / Power Tools,9
+864,Sabre saws,Home Workshop / Power Tools,9
+866,Electric soldering equipment,Home Workshop / Power Tools,9
+869,Glue guns,Home Workshop / Power Tools,9
+870,"Awls, chisels or planes",Home Workshop / Power Tools,9
+871,"Power drills or accessories, not specified",Home Workshop / Power Tools,9
+874,Cutting torches,Home Workshop / Power Tools,9
+875,Jigsaws,Home Workshop / Power Tools,9
+879,Vises or workshop clamps,Home Workshop / Power Tools,9
+880,Drain snakes,Home Workshop / Power Tools,9
+881,Other manual workshop tools,Home Workshop / Power Tools,9
+882,Nail guns or stud drivers,Home Workshop / Power Tools,9
+883,Battery chargers/adapters,Home Workshop / Power Tools,9
+884,Batteries,Home Workshop / Power Tools,9
+885,"Chains, not elsewhere classified",Home Workshop / Power Tools,9
+886,Stretch cords or stretch straps,Home Workshop / Power Tools,9
+887,"Painting equipment, powered (including sprayers, rollers or brushes)",Home Workshop / Power Tools,9
+888,"Sprayers, not elsewhere classified",Home Workshop / Power Tools,9
+890,"Torches, not specified",Home Workshop / Power Tools,9
+893,"Tools, not specified",Home Workshop / Power Tools,9
+894,Hacksaws,Home Workshop / Power Tools,9
+895,"Power saws, other or not specified",Home Workshop / Power Tools,9
+896,Welding equipment,Home Workshop / Power Tools,9
+897,"Power workshop grinders, buffers or polishers",Home Workshop / Power Tools,9
+898,"Manual workshop grinders, buffers or polishers",Home Workshop / Power Tools,9
+899,"Workshop grinders, buffers, or polishers, not specified",Home Workshop / Power Tools,9
+904,Floor waxes,Home Maintenance / Cleaning Products,6
+905,Furniture polishes or waxes,Home Maintenance / Cleaning Products,6
+908,Paint or varnish thinners (excluding turpentine),Home Maintenance / Cleaning Products,6
+909,Adhesives (excluding tapes),Home Maintenance / Cleaning Products,6
+910,Gasoline,Home Maintenance / Cleaning Products,6
+913,Lubricants,Home Maintenance / Cleaning Products,6
+914,Dry ice,Home Maintenance / Cleaning Products,6
+915,Methyl alcohol,Home Maintenance / Cleaning Products,6
+917,Charcoal,Home Maintenance / Cleaning Products,6
+920,Caulking or spackling compounds,Home Maintenance / Cleaning Products,6
+921,"Chemicals, not elsewhere classified",Home Maintenance / Cleaning Products,6
+925,"Paintbrushes or rollers, manual",Home Maintenance / Cleaning Products,6
+927,Tapes (with adhesive surfaces),Sports & Recreational Equipment,11
+929,Drain cleaners,Home Maintenance / Cleaning Products,6
+930,"Ammonia, household",Home Maintenance / Cleaning Products,6
+931,"Metal polishes, tarnish removers or preventatives",Home Maintenance / Cleaning Products,6
+933,Turpentine,Home Maintenance / Cleaning Products,6
+934,Dishwasher detergents,Home Maintenance / Cleaning Products,6
+936,Acids (excluding drain cleaners and battery acids),Home Maintenance / Cleaning Products,6
+937,Rust removers,Home Maintenance / Cleaning Products,6
+938,Swimming pool chemicals,Sports & Recreational Equipment,11
+940,Lighter fluids,Home Maintenance / Cleaning Products,6
+941,Fuels for chafing dishes or fondue pots,Home Maintenance / Cleaning Products,6
+942,Oven cleaners,Home Maintenance / Cleaning Products,6
+945,Pine oil cleaning and disinfectant preparations,Home Maintenance / Cleaning Products,6
+949,Laundry soaps or detergents,Home Maintenance / Cleaning Products,6
+951,Toilet bowl products,Home Furnishings & Fixtures,4
+952,"Fabric treatment products (excluding spot removers, cleaning fluids, bleaches and dyes)",Home Maintenance / Cleaning Products,6
+953,Abrasive cleaners,Home Maintenance / Cleaning Products,6
+954,"General purpose household cleaners (excluding abrasives, ammonia, pine oil and toilet bowl products)",Home Furnishings & Fixtures,4
+955,"Automotive chemicals (excluding antifreeze, lubricants, waxes and windshield wiper fluids)",Home Maintenance / Cleaning Products,6
+956,Bleaches (noncosmetic),Personal Use Items,7
+957,Dyes (noncosmetic),Personal Use Items,7
+960,"Paints, varnishes or shellacs",Home Maintenance / Cleaning Products,6
+962,Diesel fuels,Home Maintenance / Cleaning Products,6
+963,Kerosene,Home Maintenance / Cleaning Products,6
+964,Lamp oils,Home Maintenance / Cleaning Products,6
+965,"Fuel oils, not specified",Home Maintenance / Cleaning Products,6
+966,Antifreeze,Home Maintenance / Cleaning Products,6
+967,Windshield wiper fluids,Home Maintenance / Cleaning Products,6
+968,Caustics (excluding lye),Home Maintenance / Cleaning Products,6
+969,Lye,Home Maintenance / Cleaning Products,6
+972,"Paint or varnish removers, paintbrush cleaners (excluding turpentine)",Home Maintenance / Cleaning Products,6
+973,Liquid room deodorizers or fresheners,Home Maintenance / Cleaning Products,6
+974,Solid room deodorizers or fresheners,Home Maintenance / Cleaning Products,6
+975,"Room deodorizers or fresheners, not specified",Home Maintenance / Cleaning Products,6
+976,"Detergents, not specified",Home Maintenance / Cleaning Products,6
+977,Spot removers or cleaning fluids,Home Maintenance / Cleaning Products,6
+978,"Automotive waxes, polishes or cleaners",Home Maintenance / Cleaning Products,6
+979,Dishwashing liquid,Home Maintenance / Cleaning Products,6
+980,"Fuel storage tanks (excluding propane, LP and butane tanks)",Home Maintenance / Cleaning Products,6
+981,Gasoline cans,Home Maintenance / Cleaning Products,6
+982,School laboratory chemicals,Home Maintenance / Cleaning Products,6
+983,Soaps (excluding laundry soaps or detergents),Home Maintenance / Cleaning Products,6
+984,"Solvents, other or not specified",Home Maintenance / Cleaning Products,6
+1023,"Fertilizers, not specified",Yard & Garden Equipment,8
+1053,Fertilizers and other chemicals for outdoor use (excluding pesticides),Yard & Garden Equipment,8
+1062,"Tractors, other or not specified",Yard & Garden Equipment,8
+1102,Vacuum containers,Packaging & Containers,10
+1103,"Self-contained openers (e.g., zip-top or pull-top cans)",Packaging & Containers,10
+1107,Other containers (excluding vacuum or pressurized containers),Packaging & Containers,10
+1112,"Metal containers (excluding aerosols, trash and gasoline cans)",Packaging & Containers,10
+1114,Cardboard products,Packaging & Containers,10
+1116,Containers with key openers,Packaging & Containers,10
+1120,Glass soft drink bottles,Packaging & Containers,10
+1122,Glass alcoholic beverage bottles,Packaging & Containers,10
+1123,"Plastic containers (rigid or semi-rigid, excluding bottles and jars)",Packaging & Containers,10
+1124,Glass tubing or test tubes,Packaging & Containers,10
+1125,Wooden containers,Packaging & Containers,10
+1127,Nonglass bottles or jars (excluding baby bottles),Toys & Children's Products,12
+1128,Paper bags,Packaging & Containers,10
+1130,Plastic bags,Packaging & Containers,10
+1131,Plastic wrapping products (excluding plastic bags),Packaging & Containers,10
+1133,Aerosol containers,Packaging & Containers,10
+1134,Other glass bottles or jars,Packaging & Containers,10
+1135,"Bottles or jars, not specified",Packaging & Containers,10
+1136,Canning jars,Packaging & Containers,10
+1137,"Paper products (excluding bags, cups, straws and cardboard products)",Packaging & Containers,10
+1138,Pressurized containers (nonaerosol; excluding alcoholic beverage or soft drink bottles and cans),Packaging & Containers,10
+1139,Aluminum foil wrapping products,Packaging & Containers,10
+1140,"Glass bottles or jars, not specified",Packaging & Containers,10
+1141,"Containers, not specified",Packaging & Containers,10
+1143,Buckets or pails,Packaging & Containers,10
+1144,"Bags, not elsewhere classified",Packaging & Containers,10
+1145,Other specified plastic products,Packaging & Containers,10
+1200,"Sports and recreational activity, not elsewhere classified",Sports & Recreational Equipment,11
+1205,"Basketball (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1206,"Bowling (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1207,"Boxing (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1208,"Croquet (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1211,"Football (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1212,"Golf (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1213,"Golf carts, motorized vehicle",Sports & Recreational Equipment,11
+1215,"Lacrosse (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1217,Sleds,Sports & Recreational Equipment,11
+1233,Trampolines,Sports & Recreational Equipment,11
+1234,Treehouses or playhouses,Sports & Recreational Equipment,11
+1235,"Archery (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1237,"Gas, air or spring-operated guns (including BB guns)",Sports & Recreational Equipment,11
+1239,"Horseback riding (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1240,Aquariums or accessories,Sports & Recreational Equipment,11
+1242,Slides or sliding boards (excluding swimming pool slides),Sports & Recreational Equipment,11
+1243,Seesaws or teeterboards,Sports & Recreational Equipment,11
+1244,"Monkey bars, playground gyms or other playground climbing apparatus",Sports & Recreational Equipment,11
+1257,"Horseshoes (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1258,"Mountain climbing (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1260,"Billiards or pool (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1261,"Surfing (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1264,"Water skiing (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1266,"Volleyball (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1267,"Soccer (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1269,"Table tennis (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1270,"Wrestling (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1271,Batons,Sports & Recreational Equipment,11
+1272,"Gymnastics (activity, apparel or equipment; excluding trampolines)",Sports & Recreational Equipment,11
+1273,Toboggans,Sports & Recreational Equipment,11
+1275,"Scuba diving (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1276,"Tetherball (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1277,Swimming pool slides,Sports & Recreational Equipment,11
+1278,Diving or diving boards,Sports & Recreational Equipment,11
+1279,"Ice hockey (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1282,"Handball (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1283,Unicycles,Sports & Recreational Equipment,11
+1284,"Swimming pools, not specified",Sports & Recreational Equipment,11
+1290,"Snowmobiles (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1293,Amusement attractions (including rides),Sports & Recreational Equipment,11
+1294,Bleachers,Sports & Recreational Equipment,11
+1295,"Field hockey (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1299,"Snow tubing (activity, apparel or equipment)",Sports & Recreational Equipment,11
+1301,Tricycles (children's),Toys & Children's Products,12
+1309,Kites or kite string,Toys & Children's Products,12
+1310,Pogo sticks,Toys & Children's Products,12
+1313,Fireworks,Toys & Children's Products,12
+1314,Rocketry sets,Toys & Children's Products,12
+1319,Metal or plastic molding sets,Toys & Children's Products,12
+1322,"Children's play tents, play tunnels or other enclosures",Toys & Children's Products,12
+1325,Inflatable toys (excluding balls & balloons),Toys & Children's Products,12
+1326,"Blocks, stacking toys or pull toys",Toys & Children's Products,12
+1327,"Nonwheeled riding toys, unpowered (e.g., rocking or bouncing horses, etc.)",Toys & Children's Products,12
+1328,Wagons (children's),Toys & Children's Products,12
+1330,Powered riding toys,Toys & Children's Products,12
+1333,Skateboards,Sports & Recreational Equipment,11
+1338,Toy bows or arrows,Toys & Children's Products,12
+1342,Costumes or masks,Toys & Children's Products,12
+1344,Toy musical instruments,Toys & Children's Products,12
+1345,Building sets,Toys & Children's Products,12
+1347,Balloons (toy),Toys & Children's Products,12
+1349,Stilts,Toys & Children's Products,12
+1350,Squeeze or squeaker toys,Toys & Children's Products,12
+1352,Slingshots or sling-propelled toys,Toys & Children's Products,12
+1353,Toy boxes or chests,Toys & Children's Products,12
+1354,Marbles,Toys & Children's Products,12
+1362,Woodburning kits,Toys & Children's Products,12
+1365,Water toys (excluding squeeze or squeaker toys and inner tubes or similar flotation equipment),Toys & Children's Products,12
+1376,Molding compounds,Toys & Children's Products,12
+1381,"Toys, not elsewhere classified",Toys & Children's Products,12
+1389,Other toy weapons (nonprojectile),Toys & Children's Products,12
+1390,"Toy guns, not specified",Toys & Children's Products,12
+1392,Toy sports equipment,Toys & Children's Products,12
+1393,Chemistry sets or science kits,Toys & Children's Products,12
+1394,"Dolls, plush toys, and action figures",Toys & Children's Products,12
+1395,"Toys, not specified",Toys & Children's Products,12
+1398,"Wheeled riding toys, unpowered (excluding bicycles and tricycles)",Toys & Children's Products,12
+1399,Toy guns with projectiles,Toys & Children's Products,12
+1401,"Power lawn mowers, not specified",Yard & Garden Equipment,8
+1402,Manual push mowers (unpowered),Yard & Garden Equipment,8
+1403,Other unpowered garden tools,Yard & Garden Equipment,8
+1405,Garden tractors,Yard & Garden Equipment,8
+1406,Snow throwers/blowers,Yard & Garden Equipment,8
+1407,Garden sprayers,Yard & Garden Equipment,8
+1408,Power tillers or cultivators (not farm equipment),Yard & Garden Equipment,8
+1409,Other power garden tools,Yard & Garden Equipment,8
+1411,Chain saws,Yard & Garden Equipment,8
+1413,"Greenhouse or gardening supplies (excluding plant stands, tools, hoses, sprayers and chemicals)",Yard & Garden Equipment,8
+1414,"Garden hoses, nozzles or sprinklers",Yard & Garden Equipment,8
+1415,Manual snow or ice removal tools,Yard & Garden Equipment,8
+1422,Riding power lawn mowers,Yard & Garden Equipment,8
+1425,Wheelbarrows or lawn carts,Yard & Garden Equipment,8
+1426,Hatchets or axes,Yard & Garden Equipment,8
+1427,Power hedge trimmers,Yard & Garden Equipment,8
+1430,Seed and fertilizer spreaders,Yard & Garden Equipment,8
+1432,Animal traps,Yard & Garden Equipment,8
+1433,Power leaf mulchers and grinders,Yard & Garden Equipment,8
+1439,"Lawn mowers, not specified",Yard & Garden Equipment,8
+1445,Plant foods or fertilizers for potted plants,Yard & Garden Equipment,8
+1447,"Pruning or trimming equipment, not specified",Yard & Garden Equipment,8
+1448,Rotary power lawn mowers (walk-behind),Yard & Garden Equipment,8
+1449,Manual hedge trimmers,Yard & Garden Equipment,8
+1450,Manual lawn trimmers or edgers,Yard & Garden Equipment,8
+1452,Outdoor electric lighting equipment,Yard & Garden Equipment,8
+1453,Other manual pruning or trimming equipment,Yard & Garden Equipment,8
+1454,Other power pruning or trimming equipment,Yard & Garden Equipment,8
+1455,"Manual pruning or trimming equipment, not specified",Yard & Garden Equipment,8
+1456,"Power pruning or trimming equipment, not specified",Yard & Garden Equipment,8
+1457,Log splitters,Yard & Garden Equipment,8
+1460,"Insect traps, powered",Yard & Garden Equipment,8
+1461,Leaf blowers,Yard & Garden Equipment,8
+1462,"Pumps, not elsewhere classified",Yard & Garden Equipment,8
+1463,"Brushcutters, powered",Yard & Garden Equipment,8
+1464,"Lawn trimmers or edgers, powered (excluding brushcutters)",Yard & Garden Equipment,8
+1465,"Decorative yard equipment, excluding water features",Yard & Garden Equipment,8
+1466,"Decorative water features, including man-made ponds and fountains",Yard & Garden Equipment,8
+1502,Baby changing tables,Toys & Children's Products,12
+1505,Baby carriages,Toys & Children's Products,12
+1506,Baby gates or barriers,Toys & Children's Products,12
+1508,Baby walkers or jumpers,Toys & Children's Products,12
+1509,Baby bottles or nipples,Toys & Children's Products,12
+1510,Bottle warmers,Toys & Children's Products,12
+1511,Sterilizers (home use),Toys & Children's Products,12
+1512,Diapers,Toys & Children's Products,12
+1513,Playpens and play yards,Toys & Children's Products,12
+1517,Baby rattles,Toys & Children's Products,12
+1519,Car seats (for infants or children),Toys & Children's Products,12
+1520,Baby exercisers,Toys & Children's Products,12
+1522,Baby strollers,Toys & Children's Products,12
+1524,Baby harnesses,Toys & Children's Products,12
+1525,Pacifiers or teething rings,Toys & Children's Products,12
+1526,Crib mobiles or crib gyms,Toys & Children's Products,12
+1528,Diaper pails,Toys & Children's Products,12
+1529,Portable cribs,Toys & Children's Products,12
+1531,Baby carriers (bicycle-mounted),Toys & Children's Products,12
+1533,Night-lights,Toys & Children's Products,12
+1535,Potty chairs or training seats (for children),Toys & Children's Products,12
+1537,Bassinets or cradles,Toys & Children's Products,12
+1542,Baby mattresses or pads,Toys & Children's Products,12
+1544,Baby baths or bathinettes,Toys & Children's Products,12
+1548,"Baby carriers, not specified",Toys & Children's Products,12
+1549,Other baby carriers,Toys & Children's Products,12
+1550,"Infant and toddler play centers (excluding jumpers, bouncers, and exercisers",Toys & Children's Products,12
+1551,Diaper fasteners (excluding safety pins),Toys & Children's Products,12
+1552,(not in 2019 manual),Toys & Children's Products,12
+1553,Portable baby swings (for home use),Toys & Children's Products,12
+1554,Safety pins,Toys & Children's Products,12
+1555,High chairs,Toys & Children's Products,12
+1556,Attachable high chairs (including booster seats),Toys & Children's Products,12
+1557,Baby bathtub seats or rings (not toys),Toys & Children's Products,12
+1558,Baby bouncer seats (excl jumpers),Toys & Children's Products,12
+1560,Baby slings and wraps,Toys & Children's Products,12
+1561,Framed baby carriers (carried on the back),Toys & Children's Products,12
+1562,Other soft baby carriers,Toys & Children's Products,12
+1602,Hair dryers,Personal Use Items,7
+1604,Cigarette or pipe lighters,Personal Use Items,7
+1605,"Wigs, falls or hairpieces",Personal Use Items,7
+1607,Eye protection devices,Personal Use Items,7
+1610,Massage devices or vibrators (excluding shower attachments),Home Furnishings & Fixtures,4
+1612,Saunas,Personal Use Items,7
+1615,Footwear,Personal Use Items,7
+1616,Jewelry (excluding watches),Personal Use Items,7
+1617,Ear protection devices,Personal Use Items,7
+1618,Respiratory protection devices,Personal Use Items,7
+1619,Personal protection devices,Personal Use Items,7
+1622,Watches,Personal Use Items,7
+1623,Luggage (excluding foot lockers),Personal Use Items,7
+1625,Lighted make-up mirrors,Personal Use Items,7
+1634,Heat or infrared lamps,Personal Use Items,7
+1637,Electric combs,Personal Use Items,7
+1638,"Combs or hairbrushes, unpowered",Personal Use Items,7
+1643,"Keys, key rings or key chains",Personal Use Items,7
+1644,Nightwear,Personal Use Items,7
+1645,Day wear,Personal Use Items,7
+1646,Outerwear,Personal Use Items,7
+1647,Clothing accessories,Personal Use Items,7
+1650,Desk supplies (excluding pens and pencils),Personal Use Items,7
+1651,"Combs, not specified",Personal Use Items,7
+1654,Paper cutters,Personal Use Items,7
+1658,"Clothing, not specified",Personal Use Items,7
+1659,"Manicure, pedicure, and make-up brushes and tools (excluding cosmetics)",Personal Use Items,7
+1660,Umbrellas,Personal Use Items,7
+1661,Nonelectric razors or shavers,Personal Use Items,7
+1662,"Hair grooming equipment or accessories, not specified",Personal Use Items,7
+1664,Electric razors or shavers,Personal Use Items,7
+1667,"Razors or shavers, not specified",Personal Use Items,7
+1669,Pins and needles (excluding safety pins and knitting needles),Personal Use Items,7
+1671,"Sewing basket articles (excluding scissors, pins, needles and sewing machine accessories)",Personal Use Items,7
+1677,Other clothing,Personal Use Items,7
+1678,Bath or facial cleansing brushes,Personal Use Items,7
+1679,Grocery or shopping carts,Personal Use Items,7
+1680,"Dollies, handtrucks or luggage carriers",Personal Use Items,7
+1682,"Hair curlers, curling irons, clips & hairpins",Personal Use Items,7
+1683,Hair clippers and trimmers,Personal Use Items,7
+1684,"Carts, other or not specified",Personal Use Items,7
+1685,Pens and pencils,Personal Use Items,7
+1686,Coins,Personal Use Items,7
+1687,"Lighters, not specified",Personal Use Items,7
+1688,Fuel multi-purpose lighters (incl. micro torches),Personal Use Items,7
+1689,Electric multi-purpose lighters,Personal Use Items,7
+1690,"Multi-purpose lighters, not specified",Personal Use Items,7
+1701,Artificial Christmas trees,Home Furnishings & Fixtures,4
+1710,(not in 2019 manual),Home Furnishings & Fixtures,4
+1711,Christmas tree lights,Home Furnishings & Fixtures,4
+1712,Christmas tree stands or supports,Home Furnishings & Fixtures,4
+1714,Seasonal decorations (excluding Christmas decorations),Home Furnishings & Fixtures,4
+1715,Pet supplies (excluding foods and medicines),Home Furnishings & Fixtures,4
+1718,Flares,Home Furnishings & Fixtures,4
+1719,Lunch boxes or pails,Home Furnishings & Fixtures,4
+1720,Party favors,Home Furnishings & Fixtures,4
+1726,Lockers,Home Furnishings & Fixtures,4
+1729,Christmas decorations (nonelectric),Home Furnishings & Fixtures,4
+1730,Wooden matches,Home Furnishings & Fixtures,4
+1731,"Matches, not specified",Home Furnishings & Fixtures,4
+1733,Vending machines (excluding car washing machines),Home Furnishings & Fixtures,4
+1734,Music boxes or chimes,Home Furnishings & Fixtures,4
+1735,Coin-operated car washing equipment,Home Furnishings & Fixtures,4
+1736,Electric Christmas decorations (excluding Christmas tree lights),Home Furnishings & Fixtures,4
+1738,"Public equipment, not elsewhere classified (including conveyor belts, signs)",Home Furnishings & Fixtures,4
+1740,"Ashtrays, not electric or not battery operated or not specified",Home Furnishings & Fixtures,4
+1741,Tarpaulins,Home Furnishings & Fixtures,4
+1742,Heating or cooling comfort packs (nonelectric),Home Furnishings & Fixtures,4
+1744,"Motorized vehicles, not elsewhere classified (three or more wheels)",Home Furnishings & Fixtures,4
+1803,Thermal or sound insulation materials,Home Structures & Construction Materials,5
+1807,Floors or flooring materials,Home Structures & Construction Materials,5
+1808,Outdoor awnings or shutters,Home Structures & Construction Materials,5
+1812,"Gutters, drainpipes, downspouts or run-off pipes",Home Structures & Construction Materials,5
+1816,Scaffolding,Home Structures & Construction Materials,5
+1817,"Porches, balconies, open-side floors or floor openings",Home Structures & Construction Materials,5
+1818,"Cisterns, cesspools or septic tanks",Home Structures & Construction Materials,5
+1819,"Nails, screws, carpet tacks or thumbtacks -> Nails, screws, tacks or bolts",Home Structures & Construction Materials,5
+1820,Cabinet or door hardware,Home Structures & Construction Materials,5
+1821,Clotheslines or clothes drying racks (excluding poles),Home Structures & Construction Materials,5
+1826,Storm windows,Home Structures & Construction Materials,5
+1828,Window screens,Home Structures & Construction Materials,5
+1829,"Handrails, railings or banisters",Home Structures & Construction Materials,5
+1840,Pull-down or folding stairs,Home Structures & Construction Materials,5
+1842,Stairs or steps (excluding pull-down and folding stairs),Home Structures & Construction Materials,5
+1843,Ramps or landings,Home Structures & Construction Materials,5
+1854,Plastic panels for doors or windows,Home Structures & Construction Materials,5
+1857,Artificial turf,Home Structures & Construction Materials,5
+1863,Wallpaper,Home Structures & Construction Materials,5
+1864,Counters or countertops (excluding bars),Home Structures & Construction Materials,5
+1865,"Poles (excluding fence posts, fishing, pole vaults and play-ground equipment)",Home Structures & Construction Materials,5
+1866,General home or room involvement in fires,Home Structures & Construction Materials,5
+1870,Windowsills or frames,Home Structures & Construction Materials,5
+1871,Fences or fence posts,Home Structures & Construction Materials,5
+1876,"House repair or construction materials, not elsewhere classified",Home Structures & Construction Materials,5
+1878,Doorsills or frames,Home Structures & Construction Materials,5
+1884,Ceilings and walls (interior part of completed structure),Home Structures & Construction Materials,5
+1885,Wood paneling and particleboard,Home Structures & Construction Materials,5
+1886,Garage doors (excluding automatic garage doors or door  openers),Home Structures & Construction Materials,5
+1887,Tool sheds,Home Structures & Construction Materials,5
+1888,Window or door security barriers,Home Structures & Construction Materials,5
+1889,"Elevators or other lifts (excl. escalators, hoists, jacks, forklifts and automotive lifts)",Home Structures & Construction Materials,5
+1890,Escalators,Home Structures & Construction Materials,5
+1891,Moving walks,Home Structures & Construction Materials,5
+1892,Glass doors or doors with glass panels,Home Structures & Construction Materials,5
+1893,"Doors, other or not specified",Home Structures & Construction Materials,5
+1894,"Windows and window glass, other than storm windows",Home Structures & Construction Materials,5
+1895,Tree stands (hunting),Home Structures & Construction Materials,5
+1898,Gas fumes or gas vapors of unknown origin,Home Structures & Construction Materials,5
+1899,Carbon monoxide poisonings (when source is unknown),Home Structures & Construction Materials,5
+1903,(not in 2019 manual),Personal Use Items,7
+1913,"Cosmetics, including facial and eye make-up, deodorants, hair preparations, nail polish and removers, bath oils, skin creams",Personal Use Items,7
+1914,Veterinary medicines,Miscellaneous / Other,13
+1915,Liniments or rubbing compounds,Personal Use Items,7
+1916,Preparations containing iron salts,Personal Use Items,7
+1923,Aspirin or aspirin compounds,Personal Use Items,7
+1927,"Liquid drugs (excluding aspirin, aspirin substitutes, iron preparations and antihistamines)",Personal Use Items,7
+1928,Antihistamines,Personal Use Items,7
+1929,"Drugs or medications, not specified",Personal Use Items,7
+1930,Aspirin substitutes,Personal Use Items,7
+1931,"Tablet or capsule drugs (excluding aspirin, aspirin substitutes, iron preparations and antihistamines)",Personal Use Items,7
+1932,Other drugs or medications,Personal Use Items,7
+1934,Hot water,Personal Use Items,7
+1936,BBs or pellets,Miscellaneous / Other,13
+2300,School equipment,Miscellaneous / Other,13
+2640,Oral hygiene products,Personal Use Items,7
+3200,"Water tubing (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3202,Pedal-powered adult vehicles (three or more wheels),Sports & Recreational Equipment,11
+3203,"Skeet shooting (activity, apparel or equipment; excluding guns and ammunition)",Sports & Recreational Equipment,11
+3215,Mopeds or power-assisted cycles,Sports & Recreational Equipment,11
+3216,"Roller skating (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3217,"Skating (activity, apparel or equipment) not specified",Sports & Recreational Equipment,11
+3218,Charcoal or wood-burning grills,Sports & Recreational Equipment,11
+3219,Other playground equipment,Sports & Recreational Equipment,11
+3221,Above-ground swimming pools (excluding portable pools),Sports & Recreational Equipment,11
+3222,"Badminton (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3223,"Fishing (activity, apparel or equipment; excluding fishing knives)",Sports & Recreational Equipment,11
+3229,Electric grills,Sports & Recreational Equipment,11
+3230,Kerosene grills or stoves,Sports & Recreational Equipment,11
+3233,Other grills or stoves,Sports & Recreational Equipment,11
+3234,"Rugby (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3235,"Other ball sports (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3236,"Ball sports (activity, apparel or equipment), not specified",Sports & Recreational Equipment,11
+3245,"Street hockey (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3246,Swings or swing sets (excluding portable baby swings),Toys & Children's Products,12
+3248,Gas or LP grills or stoves (for outdoor use),Sports & Recreational Equipment,11
+3249,"Grills, not specified",Sports & Recreational Equipment,11
+3250,Portable food or beverage coolers,Sports & Recreational Equipment,11
+3251,Built-in swimming pools,Sports & Recreational Equipment,11
+3252,Sleeping bags,Sports & Recreational Equipment,11
+3254,"Cheerleading (activity, apparel or equipment; excluding batons)",Sports & Recreational Equipment,11
+3255,"Ice skating (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3256,"Squash, racquet ball or paddle ball (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3257,"Martial arts (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3259,Go-carts,Sports & Recreational Equipment,11
+3260,"Fencing (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3261,"Shuffleboard (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3262,"Swimming pool equipment (excluding chemicals, diving boards and swimming pool slides)",Sports & Recreational Equipment,11
+3265,"Weight lifting (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3272,"Hockey (activity, apparel or equipment), not specified",Sports & Recreational Equipment,11
+3273,"Playground equipment, not specified",Sports & Recreational Equipment,11
+3274,"Swimming (activity, apparel or equipment; excluding flotation devices)",Sports & Recreational Equipment,11
+3276,"Water polo (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3277,Exercise equipment (excluding weight lifting or gymnastic equipment),Sports & Recreational Equipment,11
+3278,"Dancing (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3279,Flotation toys (excluding official life-saving devices),Toys & Children's Products,12
+3282,"Curling (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3283,"Snow skiing (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3284,"Tennis (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3285,All-terrain vehicles (three wheels only; exclusively off-road),Sports & Recreational Equipment,11
+3286,"All-terrain vehicles (four wheels, excluding dune buggies; exclusively off-road)",Sports & Recreational Equipment,11
+3287,All-terrain vehicles (number of wheels not specified; excluding dune buggies; exclusively off-road),Sports & Recreational Equipment,11
+3288,Dune buggies/beach buggies,Sports & Recreational Equipment,11
+3289,"Darts, for indoor use (activity or equipment)",Sports & Recreational Equipment,11
+3290,"Darts, lawn (activity or equipment)",Sports & Recreational Equipment,11
+3291,"Darts, not specified",Sports & Recreational Equipment,11
+3293,"Water slides, not elsewhere classified",Sports & Recreational Equipment,11
+3294,"Water slides, backyard/home (not swimming pool slides)",Sports & Recreational Equipment,11
+3295,"Water slides, public (stationary amusement rides)",Sports & Recreational Equipment,11
+3296,All-terrain vehicles (more than four wheels; exclusively off-road),Sports & Recreational Equipment,11
+3297,"In-line skating (activity, apparel or equipment)",Sports & Recreational Equipment,11
+3299,"Exercise (activity or apparel without equipment), including aerobics,  stretching, walking, jogging, running (excluding track",Sports & Recreational Equipment,11
+4002,"Bedding, not specified",Home Furnishings & Fixtures,4
+4004,Mirrors or mirror glass (excluding lighted make-up mirrors),Personal Use Items,7
+4005,Filters (excluding swimming pool and aquarium filters),Sports & Recreational Equipment,11
+4008,Nonelectric blankets,Home Furnishings & Fixtures,4
+4009,Nonbaby mattresses (excluding camp mattresses),Toys & Children's Products,12
+4010,"Mattresses, not specified",Home Furnishings & Fixtures,4
+4011,Inflatable furniture,Home Furnishings & Fixtures,4
+4013,Other furniture,Home Furnishings & Fixtures,4
+4014,"Furniture, not specified",Home Furnishings & Fixtures,4
+4016,Beach chairs or folding chairs,Home Furnishings & Fixtures,4
+4025,Barstools or kitchen stools,Home Furnishings & Fixtures,4
+4030,"Bathtub or shower enclosures, not specified",Home Furnishings & Fixtures,4
+4039,Other electric lighting equipment,Home Furnishings & Fixtures,4
+4041,"Electric lighting equipment, not specified",Home Furnishings & Fixtures,4
+4042,"Lighting equipment, not specified",Home Furnishings & Fixtures,4
+4045,Fabrics (not part of finished item),Home Furnishings & Fixtures,4
+4047,"Books, magazines, albums or scrapbooks",Home Furnishings & Fixtures,4
+4050,Pillows (excluding water pillows),Home Furnishings & Fixtures,4
+4051,Sheets or pillowcases,Home Furnishings & Fixtures,4
+4054,Other bedding,Home Furnishings & Fixtures,4
+4055,"Drapery or curtain rods, hooks or rings",Home Furnishings & Fixtures,4
+4056,"Cabinets, racks, room dividers and shelves, not elsewhere classified",Home Furnishings & Fixtures,4
+4057,"Tables, not elsewhere classified (excl. baby changing tables, billiard or pool tables and television tables or stands)",Toys & Children's Products,12
+4058,Bars and bar accessories (excluding gymnastic and weight lifting equipment),Home Furnishings & Fixtures,4
+4060,Fuel-burning lighting equipment,Home Furnishings & Fixtures,4
+4061,Electrical outlets or receptacles,Home Furnishings & Fixtures,4
+4062,"Electrical wire or wiring systems (excluding panelboards, receptacles or interrupters)",Home Furnishings & Fixtures,4
+4063,"Panelboards, circuit breakers, ground fault circuit interrupters (GFCIs) or fuses",Home Furnishings & Fixtures,4
+4064,Futons,Home Furnishings & Fixtures,4
+4065,"Clocks, electric or battery operated",Home Furnishings & Fixtures,4
+4066,"Scales, electric or battery operated (excluding baby scales)",Toys & Children's Products,12
+4067,"Clocks, not electric or not battery operated or not specified",Home Furnishings & Fixtures,4
+4068,"Scales, not electric or not battery operated or not specified (excluding baby scales)",Toys & Children's Products,12
+4069,Cots,Home Furnishings & Fixtures,4
+4070,"Floor lamps or table lamps, halogen",Home Furnishings & Fixtures,4
+4071,"Floor lamps or table lamps, electric (excluding halogen lamps)",Home Furnishings & Fixtures,4
+4074,"Chairs, other or not specified",Home Furnishings & Fixtures,4
+4075,Bed rails,Home Furnishings & Fixtures,4
+4076,"Beds or bedframes, other or not specified",Home Furnishings & Fixtures,4
+4077,Extension or straight ladders,Home Furnishings & Fixtures,4
+4078,"Ladders, other or not specified",Home Furnishings & Fixtures,4
+4079,"Footstools, ottomans or hassocks",Home Furnishings & Fixtures,4
+4080,"Stools, other or not specified",Home Furnishings & Fixtures,4
+4081,"Cords, electrical, other or not specified",Home Furnishings & Fixtures,4
+4082,Toddler beds,Toys & Children's Products,12
+4083,Surge suppressors or power strips,Home Furnishings & Fixtures,4
+4084,Residential alternative energy systems for on-site power generation,Home Furnishings & Fixtures,4
+4802,"Straps, non-stretch, other, or not specified",Miscellaneous / Other,13
+5001,Other toy weapons (projectile),Toys & Children's Products,12
+5005,"Riding toys (excluding bicycles and tricycles), not specified",Toys & Children's Products,12
+5006,Other toy guns,Toys & Children's Products,12
+5007,"Toy weapons, not specified",Toys & Children's Products,12
+5010,Crayons or chalk (excluding billiard or pool chalk),Toys & Children's Products,12
+5011,"Book bags or back carriers (excluding baby carriers, luggage and camping equipment)",Toys & Children's Products,12
+5015,"Toy caps, cap toys or cap guns",Toys & Children's Products,12
+5016,"Balls, other or not specified",Toys & Children's Products,12
+5017,Flying discs and boomerangs,Toys & Children's Products,12
+5018,Doll houses and other play scenes,Toys & Children's Products,12
+5019,Games or game parts (excluding marbles and computer games),Toys & Children's Products,12
+5020,"Pretend electronics, tools, housewares, and appliances",Toys & Children's Products,12
+5021,Toy vehicles (excluding riding toys),Toys & Children's Products,12
+5022,(not in 2019 manual),Toys & Children's Products,12
+5023,(not in 2019 manual),Toys & Children's Products,12
+5024,(not in 2019 manual),Toys & Children's Products,12
+5025,(not in 2019 manual),Toys & Children's Products,12
+5029,"Camping equipment (excl. trailers, lighting equipment, sleeping bags, cots, hammocks, coolers, stoves and heaters)",Toys & Children's Products,12
+5030,"Track and field (activity, apparel or equipment; excluding jogging or running for fitness)",Sports & Recreational Equipment,11
+5031,"Snow boarding (activity, apparel or equipment)",Sports & Recreational Equipment,11
+5032,"Roller hockey (activity, apparel or equipment)",Sports & Recreational Equipment,11
+5033,Mountain or all-terrain bicycles or accessories,Sports & Recreational Equipment,11
+5034,"Softball (activity, apparel or equipment)",Sports & Recreational Equipment,11
+5035,"Minibikes, powered",Sports & Recreational Equipment,11
+5036,"Two-wheeled, powered, off-road vehicles (incl. dirt bikes and trail bikes; excl. mopeds and minibikes)",Sports & Recreational Equipment,11
+5037,Hammocks,Toys & Children's Products,12
+5040,Bicycles or accessories (excluding mountain or all-terrain bicycles),Sports & Recreational Equipment,11
+5041,"Baseball (activity, apparel or equipment; excluding softball)",Sports & Recreational Equipment,11
+5043,Portable swimming pools,Sports & Recreational Equipment,11
+5044,Utility vehicles,Toys & Children's Products,12
+5555,Substance ingested or inhaled by a victim under age 5 which could lead to a poisoning and for which there is no current,Miscellaneous / Other,13

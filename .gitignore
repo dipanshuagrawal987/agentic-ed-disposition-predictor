@@ -1,0 +1,11 @@
+# environment
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+
+# data, trained models and run outputs (see README for how to add them)
+data/
+models/
+reports/
+logs/
