@@ -33,16 +33,16 @@ database of injuries treated in emergency departments (2023 data).
 
 ```mermaid
 flowchart TD
-    A[Injury note] --> B[1. Mask<br/>hide words that give away the answer]
-    B --> C[2. Extractor agent<br/>fills in 14 fields]
-    C --> D[3. Validator agent<br/>checks fields, looks up products]
+    A[Injury note] --> B[Step 1: Mask<br/>hide words that give away the answer]
+    B --> C[Step 2: Extractor agent<br/>fills in 14 fields]
+    C --> D[Step 3: Validator agent<br/>checks fields, looks up products]
     D -- "check failed (max 2 retries)" --> C
-    D -- "passed, or gave up and flagged" --> E[4. Router<br/>sends fields to the right specialist]
-    E --> F[5. Four ML specialists<br/>Injury, Patient, Mechanism, Behavior]
-    F --> G[6. Meta-learner<br/>combines them into 5 probabilities]
-    G --> H[7. SHAP<br/>finds what drove the result]
-    H --> I[8. Explainer agent<br/>writes a short note]
-    I --> J{9. Human gate<br/>confident and low-risk?}
+    D -- "passed, or gave up and flagged" --> E[Step 4: Router<br/>sends fields to the right specialist]
+    E --> F[Step 5: Four ML specialists<br/>Injury, Patient, Mechanism, Behavior]
+    F --> G[Step 6: Meta-learner<br/>combines them into 5 probabilities]
+    G --> H[Step 7: SHAP<br/>finds what drove the result]
+    H --> I[Step 8: Explainer agent<br/>writes a short note]
+    I --> J{Step 9: Human gate<br/>confident and low-risk?}
     J -- Yes --> K[Auto report]
     J -- No --> L[Doctor review]
 ```
